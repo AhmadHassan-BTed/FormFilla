@@ -29,6 +29,29 @@
 
 <hr />
 
+## **Website & Autofill Extension**
+
+[![Apply to jobs in seconds with Zapply.](docs/assets/sponsors/apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-ahmadhassan-bted)
+
+Explore Zapply's website and check out:
+
+- Our Chrome extension, which autofills job applications in seconds.
+- A dedicated job board featuring the latest openings across various roles.
+- User accounts with multiple profiles for different resume types and roles.
+- Job application tracking with streaks and commitment awards.
+
+Experience an advanced career journey with us! 🚀
+
+<p align="center">
+  <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-ahmadhassan-bted">
+    <img src="docs/assets/sponsors/get-started-button.png" alt="Visit Zapply" width="700">
+  </a>
+</p>
+
+<p align="right"><sub>Sponsored by Zapply</sub></p>
+
+---
+
 ## The Philosophy
 
 Job hunting in the modern era is exhausting and repetitive. Candidates spend hours copying and pasting identical professional records into applicant tracking systems (ATS) like Workday, Greenhouse, and Lever—systems whose built-in resume parsers frequently misalign dates, drop job titles, and scramble contact details.
@@ -156,7 +179,7 @@ FormFilla/
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/AhmadHassan-BTed/FormFilla.git
+git clone [https://github.com/AhmadHassan-BTed/FormFilla.git](https://github.com/AhmadHassan-BTed/FormFilla.git)
 cd FormFilla
 npm install
 ```
