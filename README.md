@@ -31,7 +31,7 @@
 
 ## **Website & Autofill Extension**
 
-[![Apply to jobs in seconds with Zapply.](docs/assets/sponsors/apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-ahmadhassan-bted)
+[![Apply to jobs in seconds with Zapply.](docs/assets/sponsor/apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-ahmadhassan-bted)
 
 Explore Zapply's website and check out:
 
@@ -44,7 +44,7 @@ Experience an advanced career journey with us! 🚀
 
 <p align="center">
   <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-ahmadhassan-bted">
-    <img src="docs/assets/sponsors/get-started-button.png" alt="Visit Zapply" width="700">
+    <img src="docs/assets/sponsor/get-started-button.png" alt="Visit Zapply" width="700">
   </a>
 </p>
 
