@@ -250,12 +250,19 @@ If you prefer installing pre-packaged releases with automated updates, install F
 
 ---
 
-## Contributing & Bug Reports
+## Contributing & Documentation
 
 Contributions, issues, and feature suggestions are warmly welcomed!
 
 - Found a form where autofill didn't match cleanly?
 - Have an idea for a platform adapter or custom dictionary rules?
+
+Helpful guides and project documentation:
+- **[Developer Guide](./DEVELOPER.md)** — Local setup, folder architecture, environment variables, build/test commands, and debugging tips
+- **[Maintenance & Extension Guide](./MAINTENANCE_GUIDE.md)** — Extending recognition rules and platform adapters
+- **[Contributing Guide](./CONTRIBUTING.md)** — Fork/clone workflow, branch naming, commit style, and PR checklist
+- **[Code of Conduct](./CODE_OF_CONDUCT.md)** — Community standards (Contributor Covenant v2.1)
+- **[Changelog](./CHANGELOG.md)** — Release history and notable changes
 
 Please open an issue on our central tracker:  
 👉 **[Open an Issue or Suggestion](https://github.com/AhmadHassan-BTed/FormFilla/issues)**
